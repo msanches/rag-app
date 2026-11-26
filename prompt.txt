@@ -1,0 +1,1 @@
+Olá! Estou trabalhando em um projeto de RAG Local. Para que você entenda o contexto técnico, as bibliotecas utilizadas e as soluções de SSL que já implementei para evitar erros no Windows, leia o arquivo de contexto abaixo antes de me ajudar com as próximas tarefas: [COLE O CONTEÚDO DO PROJECT_CONTEXT.md AQUI]”

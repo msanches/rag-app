@@ -1,0 +1,1 @@
+- [PROJECT_CONTEXT.md sempre atualizado](project-context-always-update.md) — regra de documentação do projeto RAG: atualizar o PROJECT_CONTEXT.md após toda alteração relevante.

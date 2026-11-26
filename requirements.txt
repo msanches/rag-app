@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-core
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+httpx
+streamlit
