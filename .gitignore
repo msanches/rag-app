@@ -2,3 +2,4 @@
 __pycache__/
 db_rag/
 db_rag_manifest.json
+prompt.txt
