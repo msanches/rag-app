@@ -1,4 +1,4 @@
-# 📚 Local RAG with Python & LangChain — Multi-Provider Edition
+# 📚 Local RAG with Python & LangChain - Multi-Provider Edition
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.32%2B-red.svg)](https://streamlit.io/)
@@ -24,29 +24,8 @@ Sistema **RAG (Retrieval-Augmented Generation)** 100% local-first para Windows. 
 ---
 
 ## 🏗️ Arquitetura
+<img src="img/arq_fundo_branco.jpg">
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                        INGESTÃO (v2–v4)                         │
-│  PDF(s) → PyPDFLoader → RecursiveCharacterTextSplitter          │
-│       → LMStudioEmbeddings (local) → ChromaDB (./db_rag)        │
-│       └── Manifesto anti-duplicação (db_rag_manifest.json)      │
-│       └── Wipe adiado (WinError 32 safe)                        │
-└─────────────────────────────────────────────────────────────────┘
-                              ↓
-┌─────────────────────────────────────────────────────────────────┐
-│                        RECUPERAÇÃO (v2–v4)                      │
-│  Query → LMStudioEmbeddings → ChromaDB MMR                      │
-│       (k chunks diversos, fetch_k = 3×k)                        │
-└─────────────────────────────────────────────────────────────────┘
-                              ↓
-┌─────────────────────────────────────────────────────────────────┐
-│                        GERAÇÃO (v1–v4)                          │
-│  Contexto + Histórico (últimas 10 msgs) + Pergunta              │
-│       → ChatPromptTemplate → LLM (configurável v3/v4)           │
-│       → StrOutputParser → Resposta em prosa                     │
-└─────────────────────────────────────────────────────────────────┘
-```
 
 ---
 
